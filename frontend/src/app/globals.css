@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #f5f1e8;
+  --color-paper: #fbf9f3;
+  --color-sand: #e9e3d5;
+  --color-line: #d6cfbf;
+  --color-ink: #171b18;
+  --color-coal: #232925;
+  --color-graphite: #454a43;
+  --color-muted: #63645c;
+  --color-tangerine: #e8753d;
+  --color-ember: #a23f17;
+  --color-lime: #c7f05a;
+  --color-coral: #f16f61;
+  --color-sage: #8c9b82;
+  --color-moss: #2c6349;
+  --color-brick: #a3271b;
+  --color-chart-1: #d9632b;
+  --color-chart-2: #1f8a70;
+
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Geist Variable", sans-serif;
+  --font-serif: "Newsreader Variable", Georgia, serif;
+
+  --radius-control: 5px;
+  --ease-settle: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+  button:not(:disabled),
+  [role="button"],
+  select,
+  summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ember);
+    outline-offset: 2px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-lime);
+  }
+  ::selection {
+    background: var(--color-lime);
+    color: var(--color-ink);
+  }
+}
+
+@layer utilities {
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+  .scroll-slim {
+    scrollbar-width: thin;
+    scrollbar-color: #bdb6a6 transparent;
+  }
+  .prose-width {
+    max-width: 68ch;
+  }
+}
+
+/* A sheet waiting to be filled: quieter than a grey pulse, and still when motion is reduced. */
+.skeleton {
+  background: linear-gradient(100deg, #e7e1d3 40%, #f0ebdf 50%, #e7e1d3 60%) 0 0 / 220% 100%;
+  animation: sheen 1.5s linear infinite;
+  border-radius: 3px;
+}
+@keyframes sheen {
+  to {
+    background-position: -220% 0;
+  }
+}
+@keyframes caret {
+  50% {
+    opacity: 0;
+  }
+}
+.streaming > p:last-child::after,
+.streaming > :is(ul, ol):last-child > li:last-child::after {
+  content: "";
+  display: inline-block;
+  width: 0.45em;
+  height: 1em;
+  margin-left: 2px;
+  vertical-align: -0.15em;
+  background: var(--color-tangerine);
+  animation: caret 1s steps(1) infinite;
+}
+@keyframes flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+.flow {
+  stroke-dasharray: 5 7;
+  animation: flow 1.4s linear infinite;
+}
+
+/* Radix overlays */
+.overlay[data-state="open"] {
+  animation: fade 0.16s ease-out;
+}
+.dialog[data-state="open"] {
+  animation: rise 0.24s var(--ease-settle);
+}
+.drawer[data-state="open"] {
+  animation: slide 0.26s var(--ease-settle);
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes slide {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+.reduce-motion *,
+.reduce-motion ::before,
+.reduce-motion ::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}

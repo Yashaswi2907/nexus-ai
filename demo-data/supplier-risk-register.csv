@@ -1,0 +1,7 @@
+Supplier,Service,Data classification,Risk rating,Data processing agreement,Next review
+Northwind Hosting (fictional),Cloud hosting,Restricted,Medium,Signed,2026-05-10
+Blue Quill Payroll (fictional),Payroll processing,Restricted,High,Signed,2026-03-01
+Tern Analytics (fictional),Product analytics,Confidential,Medium,Signed,2026-08-20
+Orchard Print (fictional),Printed materials,Internal,Low,Not required,2027-01-15
+Kestrel Support (fictional),Customer support staffing,Restricted,High,Pending,2026-02-12
+Synthetic demo data,Fictional suppliers for the NEXUS AI demonstration,Public,Low,Not required,2026-12-31

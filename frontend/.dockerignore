@@ -1,0 +1,27 @@
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+backend/build/
+storage/
+
+# Node
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+playwright-report/
+
+# Local results and editors
+.DS_Store
+.idea/
+.vscode/
+e2e
+tests

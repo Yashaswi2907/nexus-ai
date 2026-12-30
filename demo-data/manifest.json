@@ -1,0 +1,65 @@
+{
+  "notice": "Synthetic demo document. Meridian Works is a fictional company created for the NEXUS AI demonstration.",
+  "documents": [
+    {
+      "file": "remote-work-policy-2024.pdf",
+      "title": "Employee Remote Work Policy 2024",
+      "department": "People Operations",
+      "access": "organization"
+    },
+    {
+      "file": "remote-work-policy-2026.pdf",
+      "title": "Employee Remote Work Policy 2026",
+      "department": "People Operations",
+      "access": "organization"
+    },
+    {
+      "file": "information-security-guidelines.pdf",
+      "title": "Information Security Guidelines",
+      "department": "Security",
+      "access": "organization"
+    },
+    {
+      "file": "data-protection-policy.docx",
+      "title": "Data Protection Policy",
+      "department": "Legal",
+      "access": "organization"
+    },
+    {
+      "file": "employee-leave-policy.docx",
+      "title": "Employee Leave Policy",
+      "department": "People Operations",
+      "access": "organization"
+    },
+    {
+      "file": "software-engineering-handbook.pdf",
+      "title": "Software Engineering Handbook",
+      "department": "Engineering",
+      "access": "department"
+    },
+    {
+      "file": "it-incident-response-manual.pdf",
+      "title": "IT Incident Response Manual",
+      "department": "Security",
+      "access": "organization"
+    },
+    {
+      "file": "enterprise-compliance-report-2025.pdf",
+      "title": "Enterprise Compliance Report 2025",
+      "department": "Legal",
+      "access": "department"
+    },
+    {
+      "file": "supplier-risk-register.csv",
+      "title": "Supplier Risk Register",
+      "department": "Legal",
+      "access": "department"
+    },
+    {
+      "file": "it-equipment-catalogue.xlsx",
+      "title": "IT Equipment Catalogue",
+      "department": "Engineering",
+      "access": "organization"
+    }
+  ]
+}

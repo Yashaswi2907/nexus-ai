@@ -1,0 +1,401 @@
+{
+ "recorded": "2026-12-31",
+ "top_k": 5,
+ "models": [
+  "all-MiniLM-L6-v2",
+  "ms-marco-MiniLM-L-6-v2"
+ ],
+ "labels": {
+  "dense": "Vector search only",
+  "hybrid": "Hybrid search",
+  "hybrid_rerank": "Hybrid + rank fusion + reranking"
+ },
+ "rankings": [
+  {
+   "question": "How much PTO do full-time staff get?",
+   "strategies": {
+    "dense": [
+     {
+      "id": "2a44989d",
+      "title": "Employee Remote Work Policy 2026",
+      "section": "6. Equipment and expenses",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "10f3079e",
+      "title": "Employee Remote Work Policy 2024",
+      "section": "6. Equipment and expenses",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "b19f75a7",
+      "title": "Employee Leave Policy",
+      "section": "1. Annual leave",
+      "page": 1,
+      "relevant": true
+     },
+     {
+      "id": "6d787e19",
+      "title": "Employee Leave Policy",
+      "section": "3. Parental leave",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "a60a5043",
+      "title": "Employee Remote Work Policy 2026",
+      "section": "1. Purpose and scope",
+      "page": 1,
+      "relevant": false
+     }
+    ],
+    "hybrid": [
+     {
+      "id": "b19f75a7",
+      "title": "Employee Leave Policy",
+      "section": "1. Annual leave",
+      "page": 1,
+      "relevant": true
+     },
+     {
+      "id": "6d787e19",
+      "title": "Employee Leave Policy",
+      "section": "3. Parental leave",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "2a44989d",
+      "title": "Employee Remote Work Policy 2026",
+      "section": "6. Equipment and expenses",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "8885ca4f",
+      "title": "Employee Leave Policy",
+      "section": "4. Bereavement and emergency leave",
+      "page": 2,
+      "relevant": false
+     },
+     {
+      "id": "10f3079e",
+      "title": "Employee Remote Work Policy 2024",
+      "section": "6. Equipment and expenses",
+      "page": 1,
+      "relevant": false
+     }
+    ],
+    "hybrid_rerank": [
+     {
+      "id": "b19f75a7",
+      "title": "Employee Leave Policy",
+      "section": "1. Annual leave",
+      "page": 1,
+      "relevant": true
+     },
+     {
+      "id": "6d787e19",
+      "title": "Employee Leave Policy",
+      "section": "3. Parental leave",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "2a44989d",
+      "title": "Employee Remote Work Policy 2026",
+      "section": "6. Equipment and expenses",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "c5bdb017",
+      "title": "Employee Leave Policy",
+      "section": "2. Sick leave",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "10f3079e",
+      "title": "Employee Remote Work Policy 2024",
+      "section": "6. Equipment and expenses",
+      "page": 1,
+      "relevant": false
+     }
+    ]
+   }
+  },
+  {
+   "question": "Which supplier has not signed a data processing agreement yet?",
+   "strategies": {
+    "dense": [
+     {
+      "id": "451d5c99",
+      "title": "Data Protection Policy",
+      "section": "5. Suppliers and transfers",
+      "page": 2,
+      "relevant": false
+     },
+     {
+      "id": "f300df08",
+      "title": "Supplier Risk Register",
+      "section": "Table data",
+      "page": 1,
+      "relevant": true
+     },
+     {
+      "id": "44046071",
+      "title": "Enterprise Compliance Report 2025",
+      "section": "3. Failed controls",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "56cb859b",
+      "title": "Enterprise Compliance Report 2025",
+      "section": "5. Compliance requirements for 2026",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "36d6d3a5",
+      "title": "Enterprise Compliance Report 2025",
+      "section": "Enterprise Compliance Report 2025",
+      "page": 1,
+      "relevant": false
+     }
+    ],
+    "hybrid": [
+     {
+      "id": "f300df08",
+      "title": "Supplier Risk Register",
+      "section": "Table data",
+      "page": 1,
+      "relevant": true
+     },
+     {
+      "id": "451d5c99",
+      "title": "Data Protection Policy",
+      "section": "5. Suppliers and transfers",
+      "page": 2,
+      "relevant": false
+     },
+     {
+      "id": "44046071",
+      "title": "Enterprise Compliance Report 2025",
+      "section": "3. Failed controls",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "d3fdfb56",
+      "title": "Data Protection Policy",
+      "section": "Data Protection Policy",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "56cb859b",
+      "title": "Enterprise Compliance Report 2025",
+      "section": "5. Compliance requirements for 2026",
+      "page": 1,
+      "relevant": false
+     }
+    ],
+    "hybrid_rerank": [
+     {
+      "id": "f300df08",
+      "title": "Supplier Risk Register",
+      "section": "Table data",
+      "page": 1,
+      "relevant": true
+     },
+     {
+      "id": "44046071",
+      "title": "Enterprise Compliance Report 2025",
+      "section": "3. Failed controls",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "451d5c99",
+      "title": "Data Protection Policy",
+      "section": "5. Suppliers and transfers",
+      "page": 2,
+      "relevant": false
+     },
+     {
+      "id": "56cb859b",
+      "title": "Enterprise Compliance Report 2025",
+      "section": "5. Compliance requirements for 2026",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "7f48c170",
+      "title": "Data Protection Policy",
+      "section": "1. Principles",
+      "page": 1,
+      "relevant": false
+     }
+    ]
+   }
+  },
+  {
+   "question": "Who may see restricted data?",
+   "strategies": {
+    "dense": [
+     {
+      "id": "81ac3baa",
+      "title": "Data Protection Policy",
+      "section": "3. Requests from individuals",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "5fe6c594",
+      "title": "Data Protection Policy",
+      "section": "6. Privacy by design",
+      "page": 2,
+      "relevant": false
+     },
+     {
+      "id": "9157f86f",
+      "title": "Data Protection Policy",
+      "section": "4. Personal data breaches",
+      "page": 2,
+      "relevant": false
+     },
+     {
+      "id": "451d5c99",
+      "title": "Data Protection Policy",
+      "section": "5. Suppliers and transfers",
+      "page": 2,
+      "relevant": false
+     },
+     {
+      "id": "44046071",
+      "title": "Enterprise Compliance Report 2025",
+      "section": "3. Failed controls",
+      "page": 1,
+      "relevant": false
+     }
+    ],
+    "hybrid": [
+     {
+      "id": "f300df08",
+      "title": "Supplier Risk Register",
+      "section": "Table data",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "81ac3baa",
+      "title": "Data Protection Policy",
+      "section": "3. Requests from individuals",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "9157f86f",
+      "title": "Data Protection Policy",
+      "section": "4. Personal data breaches",
+      "page": 2,
+      "relevant": false
+     },
+     {
+      "id": "5fe6c594",
+      "title": "Data Protection Policy",
+      "section": "6. Privacy by design",
+      "page": 2,
+      "relevant": false
+     },
+     {
+      "id": "451d5c99",
+      "title": "Data Protection Policy",
+      "section": "5. Suppliers and transfers",
+      "page": 2,
+      "relevant": false
+     }
+    ],
+    "hybrid_rerank": [
+     {
+      "id": "81ac3baa",
+      "title": "Data Protection Policy",
+      "section": "3. Requests from individuals",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "56cb859b",
+      "title": "Enterprise Compliance Report 2025",
+      "section": "5. Compliance requirements for 2026",
+      "page": 1,
+      "relevant": false
+     },
+     {
+      "id": "68fab9fa",
+      "title": "Information Security Guidelines",
+      "section": "7. Use of AI tools",
+      "page": 2,
+      "relevant": false
+     },
+     {
+      "id": "ffcbfd71",
+      "title": "Information Security Guidelines",
+      "section": "2. Data classification",
+      "page": 1,
+      "relevant": true
+     },
+     {
+      "id": "f300df08",
+      "title": "Supplier Risk Register",
+      "section": "Table data",
+      "page": 1,
+      "relevant": false
+     }
+    ]
+   }
+  }
+ ],
+ "summary": {
+  "dense": {
+   "mrr": 0.8484848484848485,
+   "label": "Vector search only",
+   "engine": "extractive",
+   "questions": 24,
+   "recall_at_k": 0.9545454545454546,
+   "faithfulness": 1.0,
+   "precision_at_k": 0.22727272727272727,
+   "answer_relevancy": 0.6288478120488624,
+   "citation_accuracy": 0.9047619047619048,
+   "abstained_correctly": 0.9166666666666666
+  },
+  "hybrid": {
+   "mrr": 0.9015151515151515,
+   "label": "Hybrid search",
+   "engine": "extractive",
+   "questions": 24,
+   "recall_at_k": 0.9545454545454546,
+   "faithfulness": 1.0,
+   "precision_at_k": 0.22727272727272727,
+   "answer_relevancy": 0.5940787397686587,
+   "citation_accuracy": 0.85,
+   "abstained_correctly": 0.8333333333333334
+  },
+  "hybrid_rerank": {
+   "mrr": 0.9204545454545454,
+   "label": "Hybrid + rank fusion + reranking",
+   "engine": "extractive",
+   "questions": 24,
+   "recall_at_k": 1.0,
+   "faithfulness": 1.0,
+   "precision_at_k": 0.23636363636363636,
+   "answer_relevancy": 0.6535065124175381,
+   "citation_accuracy": 0.875,
+   "abstained_correctly": 0.9166666666666666
+  }
+ }
+}

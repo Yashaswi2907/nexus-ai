@@ -1,0 +1,66 @@
+[project]
+name = "nexus-ai-backend"
+version = "1.0.0"
+description = "NEXUS AI - Enterprise Intelligence Platform (API, ingestion, retrieval and agents)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "pydantic>=2.8",
+  "pydantic-settings>=2.4",
+  "email-validator>=2.2",
+  "sqlalchemy[asyncio]>=2.0.32",
+  "asyncpg>=0.29",
+  "alembic>=1.13",
+  "pyjwt>=2.9",
+  "argon2-cffi>=23.1",
+  "python-multipart>=0.0.12",
+  "httpx>=0.27",
+  "qdrant-client>=1.12",
+  "langgraph>=0.4",
+  "redis>=5.0",
+  "pdfplumber>=0.11",
+  "python-docx>=1.1",
+  "openpyxl>=3.1",
+  "reportlab>=4.2",
+  "numpy>=1.26",
+  "tzdata>=2024.1",
+  "opentelemetry-sdk>=1.27",
+  "opentelemetry-exporter-otlp-proto-http>=1.27",
+]
+
+[project.optional-dependencies]
+# Local neural models. Kept separate so CI can choose the CPU build of torch.
+ml = ["sentence-transformers>=4.1"]
+# Optional second opinion on answer quality; see docs/evaluation.md.
+ragas = ["ragas>=0.2", "langchain-ollama>=0.2", "langchain-huggingface>=0.1"]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "ruff>=0.6"]
+
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+app = ["evaluation/datasets/*.json"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008", "E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "tests"]
+known-third-party = ["alembic"]
